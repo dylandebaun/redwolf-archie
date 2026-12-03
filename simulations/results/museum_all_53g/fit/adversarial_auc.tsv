@@ -1,0 +1,10 @@
+features	seed	auc
+7 summary	0	0.8240
+7 summary	1	0.8290
+7 summary	2	0.8350
+distance vector	0	0.7562
+distance vector	1	0.7507
+distance vector	2	0.7746
+all features	0	0.9201
+all features	1	0.9093
+all features	2	0.9169
