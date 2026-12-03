@@ -1,0 +1,2 @@
+model_source	train_rows	test_rows_total	test_rows_used	include_inbetween	n_focal_haps	feature_count	archaic_label_col	not_archaic_col	inbetween_col	auc	best_f1_threshold	best_f1_value	best_f1_precision	best_f1_recall	best_youden_threshold	best_youden_j
+loaded	220000	22000	21983	FALSE	22	51	53	54	55	0.9769472659812	0.48	0.943046820405311	0.939043907870016	0.947084005895151	0.657	0.851680906819588

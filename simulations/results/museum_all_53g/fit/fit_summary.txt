@@ -1,0 +1,21 @@
+config: simulations/config/museum_all_53g.yaml
+real: results/rw_museum_all_53g/data/window_stats
+
+windows: sim 10000, real 44091 (autosomes)
+
+per-feature KS (sim median / real median):
+  min_dist_ref   KS 0.042   (7.616 / 7.746)
+  s_star         KS 0.082   (2.6e+04 / 2.719e+04)
+  private_snps   KS 0.093   (23 / 20)
+  dist_mean      KS 0.124   (6.732 / 7.167)
+  dist_var       KS 0.116   (4.858 / 4.444)
+  dist_skew      KS 0.108   (-1.854 / -2.131)
+  dist_kurt      KS 0.106   (3.206 / 4.507)
+  mean KS 0.096
+
+frequency-spectrum L1 (all-derived bin excluded): 0.094
+
+adversarial AUC (0.5 = indistinguishable; 2000 windows per side):
+  7 summary        0.829
+  distance vector  0.760
+  all features     0.915
