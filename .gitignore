@@ -34,3 +34,14 @@ sensitivity/*/results/*/*
 !sensitivity/*/results/*/sim_meta.json
 !sensitivity/*/results/*/calls/
 sensitivity/*/results/*/calls/*.windows.tsv.gz
+# coyote reference-panel comparison: keep configs, scripts, summary, calls,
+# fits and thresholds; phased VCFs, features, trained models, simulated data
+# and logs are large/reproducible
+coyote_ref/logs/
+coyote_ref/logs_submitted_*.txt
+coyote_ref/results/*/*
+!coyote_ref/results/rw_*/calls/
+coyote_ref/models/*/*
+!coyote_ref/models/*/fit/
+!coyote_ref/models/*/thresholds.*.tsv
+!coyote_ref/models/*/sim_meta.json

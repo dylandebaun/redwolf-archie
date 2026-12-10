@@ -1,0 +1,7 @@
+panel	coyote_ref	n_focal_haps	auc	thr_fpr0_05	recall_fpr0_05	fit_mean_ks	fit_sfs_l1	fit_adv_auc_all
+set1	AL	20	0.975	0.734	0.887	0.082	0.102	0.91
+set1	AL+IL	20	0.984	0.65	0.93	0.079	0.102	0.903
+set1	AL+FL+IL+OH	20	0.992	0.554	0.96	0.078	0.104	0.911
+set2	AL	28	0.958	0.701	0.811	0.06	0.169	0.885
+set2	AL+IL	28	0.969	0.696	0.849	0.056	0.167	0.893
+set2	AL+FL+IL+OH	28	0.983	0.6	0.915	0.059	0.173	0.904

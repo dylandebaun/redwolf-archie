@@ -1,0 +1,15 @@
+{
+  "n_focal_haps": 28,
+  "n_ref_haps": 8,
+  "window_size": 50000,
+  "nreps_train": 10000,
+  "nreps_test": 1000,
+  "feature_count": 64,
+  "archaic_col": 65,
+  "not_archaic_col": 66,
+  "inbetween_col": 67,
+  "prop_archaic_col": 68,
+  "total_cols": 68,
+  "drop_all_derived_bin": 1,
+  "model_dir": "coyote_ref/models/set2_all4_53g"
+}

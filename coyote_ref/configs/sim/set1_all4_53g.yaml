@@ -1,0 +1,53 @@
+# =============================================================================
+# set1_all4_53g: ArchIE training simulations, coyote reference-panel comparison
+# (coyote_ref/make_configs.py writes this file; edit that script instead).
+# Focal panel set1 (20 haps) with 8 reference coyote haps (all four coyotes (AL, FL, IL, OH)),
+# matched to coyote_ref/configs/real/rw_set1_all4_53g.yaml.
+# Demography as simulations/config/final_53g.yaml (see simulations/README.md)
+# except: admixture_fraction 0.35 (as museum_all_53g: between the best fits for the 1935-56 (0.30) and 1965-79 (0.40) museum wolves);
+# event times moved closer by 5.22 generations ((1975 - 1954.1 mean collection year of the 9 dated samples) / 4-yr generations).
+# The three coyote panels of one focal panel differ only in the number of
+# reference haplotypes.
+# =============================================================================
+
+experiment:
+  name: set1_all4_53g
+real_config: coyote_ref/configs/real/rw_set1_all4_53g.yaml
+out_dir: coyote_ref/models/set1_all4_53g
+
+sim:
+  ms_bin: archie/ArchIE/msmodified/ms
+  template: simulations/templates/rw_collapse_outgroup.tmpl
+  nreps_train: 10000
+  nreps_test: 1000
+  seed: 1
+  workers: 8
+  N0: 60000
+  mu: 4.0e-9
+  recomb_rate: 8.0e-9
+  theta_gamma_shape: 6
+
+demography:
+  admixture_fraction: 0.35
+  Ne_rw_recent: 2000
+  Ne_rw_hist: 15000
+  Ne_rwextinct: 60
+  Ne_coyote: 60000
+  Ne_anc: 84000
+  Ne_outgroup: 120000
+  t_collapse: 94.78
+  t_admix: 13.78
+  t_rwextinct: 13.78
+  t_rwmerge: 18.78
+  t_rw_coyote: 18744.78
+  t_outgroup: 49994.78
+
+polarization:
+  by_outgroup: true
+
+features:
+  drop_all_derived_bin: true
+
+calibration:
+  target_fpr: [0.01, 0.02, 0.05]
+  include_inbetween: false

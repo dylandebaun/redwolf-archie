@@ -1,0 +1,21 @@
+config: coyote_ref/configs/sim/set2_al_53g.yaml
+real: coyote_ref/results/rw_set2_al_53g/data/window_stats
+
+windows: sim 10000, real 44091 (autosomes)
+
+per-feature KS (sim median / real median):
+  min_dist_ref   KS 0.049   (7.55 / 7.55)
+  s_star         KS 0.109   (2.16e+04 / 2.745e+04)
+  private_snps   KS 0.045   (22 / 21)
+  dist_mean      KS 0.049   (7.119 / 7.185)
+  dist_var       KS 0.071   (4.179 / 3.963)
+  dist_skew      KS 0.053   (-2.311 / -2.21)
+  dist_kurt      KS 0.043   (5.492 / 5.073)
+  mean KS 0.060
+
+frequency-spectrum L1 (all-derived bin excluded): 0.169
+
+adversarial AUC (0.5 = indistinguishable; 2000 windows per side):
+  7 summary        0.786
+  distance vector  0.725
+  all features     0.885
